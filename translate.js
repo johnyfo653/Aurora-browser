@@ -1,0 +1,1 @@
+(async()=>{const r=await fetch('lang/cs.json');const d=await r.json();document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(d[k]) el.textContent=d[k];});})();

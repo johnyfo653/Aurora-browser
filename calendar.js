@@ -1,0 +1,1 @@
+function initCalendar(){document.getElementById('todayDate').textContent=new Date().toLocaleDateString('cs-CZ');document.getElementById('nameday').textContent='—';}
